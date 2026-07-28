@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Buildout - XIntroSection</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+      <div class="left_menu">
+        <img src="./assets/images/logo.svg" alt="snap's logo" class="logo">
+      
+        <!-- Mobile Menu Icons -->
+     
+        <img src="./assets/images/icon-menu.svg" alt="open menu" class="open-menu">
+        <img src="./assets/images/icon-close-menu.svg" alt="close menu" class="close-menu hidden">
+
+        <nav>
+          <ul>
+            <li class="nav-link">
+              <button>
+                Features 
+                <span class="submenu active">&#x2304;</span>
+                <span class="submenu">&#x2303;</span>
+              </button>
+              <ul class="dropdown-list">
+                <li class="dropdown-link"><a href="#" aria-label="todo-list">Todo List</a></li>
+                <li class="dropdown-link"><a href="#">Calendar</a></li>
+                <li class="dropdown-link"><a href="#">Reminders</a></li>
+                <li class="dropdown-link"><a href="#">Planning</a></li>
+              </ul>
+            </li>
+            <li class="nav-link">
+              <button>
+                Company 
+                <span class="submenu active">&#x2304;</span>
+                <span class="submenu">&#x2303;</span>
+              </button>
+              <ul class="dropdown-list">
+                <li class="dropdown-link"><a href="#">History</a></li>
+                <li class="dropdown-link"><a href="#">Our Team</a></li>
+                <li class="dropdown-link"><a href="#">Blog</a></li>
+              </ul>
+            </li>
+            <li><a href="#">Careers</a></li>
+            <li><a href="#">About</a></li>
+          </ul>
+        </nav>
+
+        <div class="overlay"></div>
+        
+      </div>
+      
+        <!-- Registration -->
+        <div class="registration">
+          <button>Login</button>
+          <button>Register</button>
+        </div>
+      </header>
+      
+      <main>
+        <picture>
+          <source srcset="./assets/images/image-hero-desktop.png" media="(min-width: 768px)">
+          <img src="./assets/images/image-hero-mobile.png" alt="hero image">
+        </picture>
+      
+        <div class="text-content">
+          <h1>Make remote work</h1>
+          <p>Get your team in sync, no matter your location. Streamline processes, create team rituals, and watch productivity soar.</p>
+          <button>Learn more</button>
+        </div>
+      
+        <div class="clients">
+          <img src="./assets/images/client-databiz.svg" alt="Databiz">
+          <img src="./assets/images/client-audiophile.svg" alt="Audiophile">
+          <img src="./assets/images/client-meet.svg" alt="Meet">
+          <img src="./assets/images/client-maker.svg" alt="Maker">
+        </div>
+        <footer class="attribution">
+          Challenge by <a href="https://crio.do" target="_blank">Crio</a>. Coded by <a href="https://www.github.com/Nagarajumv99" target="_blank">Nagaraju M V</a>.
+      </footer>
+      </main>
+      
+      <!-- <footer class="attribution">
+        <a href="https://crio.do" target="_blank">Crio.do</a>
+      </footer> -->
+      <script src="script.js"></script>
+</body>
+</html>
